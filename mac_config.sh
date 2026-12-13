@@ -17,7 +17,7 @@ echo "Cloning mac-setup to $REPO_DIR..."
 mkdir -p ~/.config
 git clone --recursive "$REPO_URL" "$REPO_DIR"
 
-# Install dependencies from Brewfile (includes Raycast, Vorssaint)
+# Install dependencies from Brewfile (includes Raycast)
 echo "Installing dependencies from Brewfile..."
 brew bundle --file="$REPO_DIR/Brewfile"
 
@@ -51,12 +51,17 @@ ln -s "$REPO_DIR/kitty" ~/.config/kitty
 
 ln -s ~/.config/zsh-files/_zshenv ~/.zshenv
 
-echo "Installing rishabhwm (window manager)..."
+echo "Installing rishabh-tools (rishabhwm, rishabhfc, lock-in)..."
 # Config first, so rishabhwm doesn't write its own default on first launch
 ln -s "$REPO_DIR/rishabhwm-config" ~/.config/rishabhwm
-"$REPO_DIR/rishabhwm/scripts/install.sh"
+"$REPO_DIR/rishabh-tools/rishabhwm/scripts/install.sh"
+"$REPO_DIR/rishabh-tools/rishabhfc/scripts/install.sh"
+"$REPO_DIR/rishabh-tools/lock-in/scripts/install.sh"
 
-echo "Allow rishabhwm in System Settings → Privacy & Security → Accessibility. Hit Enter to continue"
+echo "Installing Vorssaint with the Lock In tile (built from source)..."
+"$REPO_DIR/rishabh-tools/lock-in/scripts/install-vorssaint.sh"
+
+echo "Allow rishabhwm and lock-in in System Settings → Privacy & Security → Accessibility. Hit Enter to continue"
 read -rs
 
 echo "Configuring Dock..."

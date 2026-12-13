@@ -1,6 +1,6 @@
 [submodule "zsh-files/.zprezto"]
 	path = zsh-files/.zprezto
 	url = https://github.com/sorin-ionescu/prezto
-[submodule "rishabhwm"]
-	path = rishabhwm
-	url = https://github.com/rishabh-tole/rishabhwm.git
+[submodule "rishabh-tools"]
+	path = rishabh-tools
+	url = https://github.com/rishabh-tole/rishabh-tools.git

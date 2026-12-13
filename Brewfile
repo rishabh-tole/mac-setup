@@ -3,7 +3,6 @@ cask "kitty"
 cask "docker-desktop"
 cask "google-chrome"
 cask "raycast"                    # Spotlight replacement
-cask "vorssaint"                  # Menu bar toolkit: keep-awake, system monitor, volume mixer
 
 brew "zsh"
 brew "tree"
