@@ -1,21 +1,30 @@
-# rishabhwm config. Reload: menu bar → Reload Config, or ⌥⇧; then Esc.
-# Find an app's bundle id:  osascript -e 'id of app "Claude"'
+# rishabhwm config. Written by the settings window; hand edits are fine too.
+# Reload: menu bar → Reload Config, or ⌥⇧; then Esc.
 
 # Apps that always open on a workspace (1-9, A-Z except F H J K L).
 [apps]
 "com.anthropic.claudefordesktop" = "C"
 "com.google.Chrome" = "B"
+"com.google.android.studio" = "A"
+"com.hnc.Discord" = "D"
 "com.microsoft.VSCode" = "E"
 "net.kovidgoyal.kitty" = "T"
-"com.hnc.Discord" = "D"
-"com.google.android.studio" = "A"
 
 # Apps that float instead of tiling.
 [floating]
-"com.docker.docker" = true
 "com.apple.systempreferences" = true
+"com.docker.docker" = true
 
 [layout]
 inner-gap = 0
 outer-gap = 0
 accordion-padding = 30
+
+[behavior]
+focus-wrap = true
+pause-on-multiple-displays = false
+
+# Workspaces pinned to a display: main, secondary, builtin or external. "*" = every other workspace.
+[monitors]
+"*" = "builtin"
+"1" = "main"
